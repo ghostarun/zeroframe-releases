@@ -6,27 +6,26 @@ A lightweight, **zero-FPS-tax** Windows 11 clipper & Clip Studio for **Overwatch
 
 ---
 
-## Download Latest (`v6.7.1` Friends Beta)
+## Download Latest (`v6.8.0` Friends Beta)
 
-- **[Download ZeroFrame-Setup-v6.7.1.exe (224 MB — Recommended Installer)](https://github.com/ghostarun/zeroframe-releases/releases/download/v6.7.1/ZeroFrame-Setup-v6.7.1.exe)**
-- **[Download ZeroFrame-Portable-v6.7.1-win-x64.zip (260 MB — Portable, No Install)](https://github.com/ghostarun/zeroframe-releases/releases/download/v6.7.1/ZeroFrame-Portable-v6.7.1-win-x64.zip)**
-- **[SHA256SUMS.txt](https://github.com/ghostarun/zeroframe-releases/releases/download/v6.7.1/SHA256SUMS.txt)**
+- **[Download ZeroFrame-Setup-v6.8.0.exe (224 MB — Recommended Installer)](https://github.com/ghostarun/zeroframe-releases/releases/download/v6.8.0/ZeroFrame-Setup-v6.8.0.exe)**
+- **[Download ZeroFrame-Portable-v6.8.0-win-x64.zip (260 MB — Portable, No Install)](https://github.com/ghostarun/zeroframe-releases/releases/download/v6.8.0/ZeroFrame-Portable-v6.8.0-win-x64.zip)**
+- **[SHA256SUMS.txt](https://github.com/ghostarun/zeroframe-releases/releases/download/v6.8.0/SHA256SUMS.txt)**
 - **[All Releases](https://github.com/ghostarun/zeroframe-releases/releases/latest)**
 
 ---
 
-## 3-Minute Setup
+## 3-Minute Guided Setup
 
-1. **Run `ZeroFrame-Setup-v6.7.1.exe`** *(if Windows SmartScreen shows a blue prompt on this unsigned Friends Beta build, click **More info → Run anyway**).*
-2. **In OBS Studio:** open **Tools → WebSocket Server Settings** and check **Enable WebSocket server** (port `4455`).
-3. **In ZeroFrame → Capture tab:** click **`Install ZeroFrame OBS Scenes`** (1 click installs `ZeroFrame-Competitive`, `ZeroFrame-OW2`, `ZeroFrame-Valorant` WGC, and `ZeroFrame-Master`), then click **Minimize to tray** before queueing!
+1. **Run `ZeroFrame-Setup-v6.8.0.exe`** *(if Windows SmartScreen shows a blue prompt on this unsigned Friends Beta build, click **More info → Run anyway**).*
+2. **Open ZeroFrame → Capture → Guided OBS & RTSS Setup Wizard:**
+   - Launch OBS in 1 click, enable WebSocket v5 (`Tools → WebSocket Server Settings → Enable`, Port `4455`), and click **`Connect OBS`**.
+   - Click **`1-Click Install OBS Profile & Scenes`** — ZeroFrame auto-detects **NVIDIA (NVENC)**, **AMD Radeon (AMF)**, or **Intel (QuickSync)** and installs `ZeroFrame-OW2`, Vanguard-safe `ZeroFrame-Valorant` (WGC), and `ZeroFrame-Master`.
+   - *(Optional)* Launch or install **RTSS** for live 1% low FPS & drop autopsy.
+3. **Click `1-Click Apply Safe Fixes` in the Auto PC FPS Optimizer** (zero LLM, 100% reversible with **`Undo All`**) — automatically checks GameDVR, Game Mode, Desktop Power Plan, Mouse Acceleration, competing overlays (Overwolf/NVIDIA Overlay/Discord Clips), and optional OW2/Valorant INI tweaks.
 
-### New in `v6.7.1`: 100% Read-Only Match Found, Phone & Discord Alerts!
-Open **Capture → Match Found & Queue Alerts** to turn on:
-- **Local Windows Chime** (plays even if your game is muted while watching a movie!)
-- **Auto-Focus Game Window** (opt-in — brings OW2/Valorant forward when alt-tabbed)
-- **Phone Push (`ntfy.sh`):** Click **`1-Click Generate Topic`**, paste into the free **ntfy** app on iOS/Android, done!
-- **Discord Channel Ping + Live OW2 Inactivity Kickout Countdown:** Paste your Discord Webhook URL + type `\@yourname` in Discord to grab your `<@ID>` ping — gets live ticking Discord countdowns if OW2 shows an inactivity warning!
+### Plus: 100% Read-Only Match Found, Phone & Discord Alerts + Auto-Updater!
+- **Local Windows Chime**, **Opt-in Auto-Focus**, **1-Click `ntfy.sh` Phone Push**, and **Discord Webhook Ping + Live OW2 Inactivity Kickout Countdown**.
+- **1-Click `Check Updates`** verifies SHA-256 automatically and installs future updates cleanly.
 
-### Full Guide & Troubleshooting
-Read [**FRIENDS-BETA-SETUP.md**](./FRIENDS-BETA-SETUP.md) for hotkeys (`F8` instant clip, `F9` record, `F10` bookmark), 2nd-monitor widget modes, 1-click **Export Diagnostics ZIP** for Discord bug reports, and clean uninstall instructions.
+Read [**FRIENDS-BETA-SETUP.md**](./FRIENDS-BETA-SETUP.md) for the complete walkthrough, hotkeys (`F8`/`F9`/`F10`), 1-click Diagnostics ZIP, and clean uninstall instructions.

@@ -1,6 +1,6 @@
 # ZeroFrame downloads
 
-ZeroFrame is now open source. The app, its code and all new versions are at **[github.com/ghostarun/zeroframe](https://github.com/ghostarun/zeroframe)**.
+ZeroFrame records your matches on Windows 11 and finds the best moments. This page has the finished downloads only; the source code is not public.
 
 **[Download the latest version](https://github.com/ghostarun/zeroframe/releases/latest)** · [Setup guide](./FRIENDS-BETA-SETUP.md)
 
